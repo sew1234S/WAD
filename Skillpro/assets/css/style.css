@@ -1,0 +1,231 @@
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    background: #004080;
+    color: #080707;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff9900;
+}
+
+
+.hero-banner {
+    height: 100vh;
+    background: url('../images/11.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    color: #fff;
+}
+
+.hero-banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4); /* overlay */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.hero-content .btn {
+    display: inline-block;
+    padding: 15px 35px;
+    font-size: 18px;
+    background: #ff9900;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.hero-content .btn:hover {
+    background: #004080;
+}
+
+/* =======================
+   Sections
+======================= */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+
+.courses-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+    background-image:'../images/courses-th.jpg';
+}
+
+.course-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 280px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+}
+
+.course-card h3 {
+    margin-bottom: 15px;
+    color: #004080;
+    font-size: 22px;
+}
+
+.course-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.course-card .btn {
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: #004080;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: background 0.3s;
+}
+
+.course-card .btn:hover {
+    background: #ff9900;
+}
+
+
+.course-details {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 50px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.course-details h2 {
+    color: #004080;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.course-details p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+
+.contact-info {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f2f2f2;
+    font-size: 1.2rem;
+}
+
+
+footer {
+    background: #004080;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+    margin-top: auto; 
+}
+
+
+@media screen and (max-width: 992px) {
+    .hero-content h1 { font-size: 3rem; }
+    .hero-content p { font-size: 1.3rem; }
+    .course-card { width: 45%; }
+}
+
+@media screen and (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul li {
+        margin: 10px 0;
+    }
+    .hero-content h1 { font-size: 2.2rem; }
+    .hero-content p { font-size: 1rem; }
+    .course-card { width: 80%; }
+}
+
+
+
